@@ -1,0 +1,30 @@
+@import 'tailwindcss';
+
+body {
+    font-family: 'Playfair Display',serif;
+}
+
+:root {
+--primary: #8b4513;
+--background: #faf8f6;
+--foreground: #3d2f2a;
+--border: #e0d4c7;
+--secondary:rgb(244, 236, 228);
+
+}
+
+.text-primary {
+  color: var(--primary);
+}
+.text-foreground{
+ color: var(--foreground);
+}
+.bg-primary{
+    background-color: var(--primary);
+}
+.border-border {
+    border-color: var(--border);
+}
+.bg-secondary {
+    background-color: var(--secondary);
+}
